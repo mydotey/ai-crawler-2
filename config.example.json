@@ -1,0 +1,26 @@
+{
+  "cookies": {
+    "session_id": "your_session_id_here",
+    "token": "your_auth_token_here"
+  },
+  "startUrls": [
+    "https://example.com",
+    "https://example.com/docs",
+    "https://www.baidu.com",
+    "https://www.sina.com.cn"
+  ],
+  "excludeUrls": [
+    "https://example.com/logout",
+    "https://example.com/admin"
+  ],
+  "depth": 2,
+  "maxCount": 10,
+  "output": "./crawled_pages",
+  "timeout": 30000,
+  "threadPoolSize": 5,
+  "paramsToConsider": [
+    "id",
+    "page",
+    "category"
+  ]
+}

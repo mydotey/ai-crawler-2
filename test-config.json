@@ -1,0 +1,10 @@
+{
+  "cookies": {},
+  "startUrls": [
+    "https://example.com"
+  ],
+  "excludeUrls": [],
+  "depth": 1,
+  "maxCount": 10,
+  "output": "output/test-pdfs"
+}
